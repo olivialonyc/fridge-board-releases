@@ -1,0 +1,31 @@
+{
+  "name": "Fridge Board",
+  "slug": "fridge-board",
+  "packageName": "com.tinkercraft.fridgeboard",
+  "version": "1.0.0",
+  "category": "productivity",
+  "price": "0.99",
+  "icon": "\ud83e\uddf2",
+  "description": "A shared family fridge for notes, photos, permission slips and voice reminders that stays in sync on everyone's phones. Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "fridge-board.apk",
+  "notKidSafe": true,
+  "audience": "general",
+  "capabilities": {
+    "storage": true,
+    "photos": true,
+    "microphone": true
+  },
+  "networkAllow": [
+    "https://tinkercraft.xyz"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ],
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee"
+}
